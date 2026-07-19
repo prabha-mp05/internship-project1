@@ -1,0 +1,16 @@
+.body{
+    background-color:#FFF8e7;
+    
+}
+.nav{
+    background-color:#5c4033;
+    padding: 30px;
+
+}
+.ul,li{
+    display: inline-block;
+    align-items: center;
+    margin-left: 30px;
+    color:#F5F5DC ;
+    
+}
